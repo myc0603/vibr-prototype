@@ -1,0 +1,5 @@
+{
+  "name": "VIBR - 음악 소셜 큐레이션 서비스",
+  "description": "A social music discovery platform where users can share content, explore friends' playlists, and listen to music in real-time.",
+  "requestFramePermissions": []
+}
